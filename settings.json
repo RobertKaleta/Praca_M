@@ -1,0 +1,12 @@
+{
+  "LEFT_X": 673,
+  "ZERO_X": 1049,
+  "RIGHT_X": 1433,
+  "MODEL_PATH": "dataset\\runs\\detect\\train6\\weights\\best.pt",
+  "SHOW_PROGRESSBAR": true,
+  "SHOW_ZEROS": false,
+  "SHOW_AVG": false,
+  "SHOW_PLUSMINUS": false,
+  "SHOW_ZERO_COUNT": false,
+  "SHOW_ZERO_INTERVALS": false
+}
